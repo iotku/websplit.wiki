@@ -1,4 +1,5 @@
-# Hotkeys (Hopefully configurable in the future.)
+# Usage
+## Hotkeys (Hopefully configurable in the future.)
 
 Start / Split :: L
 
